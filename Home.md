@@ -1,5 +1,3 @@
-# Posts
-
 - [O que é um Navegador e Como Funciona?](./markdown/browser.md)
 - [Como funciona o HTTP?](./markdown/http.md)
 - [O que é a Web?](./markdown/web.md)
